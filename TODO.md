@@ -3,14 +3,14 @@
 ## 1. Inicializar el repositorio Git para GitHub Pages
 - [x] Crear la carpeta `mpueblarivera.github.io` e inicializar Git (`main`).
 - [x] Crear `.gitignore` base para web estática.
-- [ ] Crear el repositorio remoto `mpueblarivera.github.io` en GitHub y conectarlo (`git remote add origin ...`).
-- [ ] Habilitar **GitHub Pages** en *Settings → Pages* (rama `main`, carpeta `/ (root)`).
+- [x] Crear el repositorio remoto `mpueblarivera.github.io` en GitHub y conectarlo (`git remote add origin ...`).
+- [x] Habilitar **GitHub Pages** en *Settings → Pages* (rama `main`, carpeta `/ (root)`).
 
 ## 2. Guardar el archivo maestro `DESIGN.md`
-- [ ] Crear la carpeta `.agent/` o `docs/brand/` dentro del repositorio.
-- [ ] Copiar `design_system_ingenier_a_editorial.md` como `DESIGN.md`.
-- [ ] Hacer commit del archivo maestro.
-- [ ] **Verificación:** Confirmar que `DESIGN.md` contiene los tokens de color (HEX), familias tipográficas, reglas de espaciado y estilo de componentes.
+- [x] Crear la carpeta `.agent/` o `docs/brand/` dentro del repositorio.
+- [x] Copiar `design_system_ingenier_a_editorial.md` como `DESIGN.md`.
+- [x] Hacer commit del archivo maestro.
+- [x] **Verificación:** Confirmar que `DESIGN.md` contiene los tokens de color (HEX), familias tipográficas, reglas de espaciado y estilo de componentes.
 
 ## 3. Generar la guía de estilo visual (`styleguide.html`) con `agy` CLI
 - [ ] Abrir `agy` CLI en la raíz del repositorio.
